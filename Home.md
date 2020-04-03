@@ -26,5 +26,5 @@ Design mockups.
 Hand Flow chart
 ![Hand Flow Chart](https://cdn2.hubspot.net/hubfs/441795/website/github/WebRTC%20-%20NetCore%20Poker-HAND%20Flowchart.jpg)
 
-High level arquitecture
+
 ![Arquitecture](https://cdn2.hubspot.net/hubfs/441795/website/github/WebRTC%20-%20NetCore%20Poker-Arquitecture.jpg)
